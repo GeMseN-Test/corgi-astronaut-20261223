@@ -18,6 +18,7 @@ runaway halved egg and one pea drift past the helmet, and the corgi's
 eyes cross happily toward the egg it cannot reach. Warm rim light from
 Earth, deep navy cabin edges, no text, no clutter beyond the joke.
 
-Code-drawn with a supersampled rasterizer (ellipses, polygons, thick
-polylines, gradients) plus a from-scratch PNG encoder, standard library
-only, so the sealed sandbox needs no installs and no network.
+Final picture generated with Muse Image and approved by the owner
+before submission. `main.py` (standard library only, no network)
+writes that exact approved 1024x1024 picture to the output folder,
+mode 0644, so the sealed sandbox needs no installs.
